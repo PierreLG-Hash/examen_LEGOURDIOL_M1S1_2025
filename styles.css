@@ -1,0 +1,113 @@
+.titre {
+    display: flex; justify-content: space-between; align-items: center;
+}
+
+.un {
+    display: flex; justify-content: space-between;background-color: aqua;
+}
+
+.triplé {
+    display: flex;
+}
+
+.boxe { 
+      background-color: #FFFFFF; 
+border: 1px solid #F0D2B0;
+margin: 16px;
+padding: 14px;
+margin-bottom: 14px;
+padding: 6px 10px; 
+}
+
+.tout {
+display: flex;
+}
+
+.un {
+    background-color: ;
+}
+
+aside { 
+width: 60%;
+}
+
+main {
+width: 40%;justify-content: center;
+align-items: center;
+}
+
+body {
+background-color: #FFF8F0; font-family: Arial, sans-serif;
+}
+
+header {
+background-color: #F3C892;
+justify-content: center;
+align-items: center;
+padding-right: 1%;
+padding-left: 1%;
+}
+
+
+.un {
+background-color: #FFFFFF; 
+border: 1px solid #F0D2B0;
+margin: 16px;
+padding: 14px;
+margin-bottom: 14px;
+padding: 6px 10px; 
+
+}
+.deux {
+background-color: #FFFFFF;
+border: 1px solid #F0D2B0;
+margin: 16px;
+padding: 14px;
+margin-bottom: 14px;
+padding: 6px 10px; 
+}
+.trois {
+background-color: #FFFFFF;
+border: 1px solid #F0D2B0;
+margin: 16px;
+padding: 14px;
+margin-bottom: 14px;
+padding: 6px 10px; 
+}
+.quatre {
+    background-color: #FFFFFF;
+    border: 1px solid #F0D2B0;
+    margin: 16px;
+padding: 14px;
+margin-bottom: 14px;
+padding: 6px 10px; 
+    
+}
+.cinq {
+    background-color: #FFFFFF;
+    border: 1px solid #F0D2B0;
+    margin: 16px;
+padding: 14px;
+margin-bottom: 14px;
+padding: 6px 10px; 
+}
+.six {
+    background-color: #FFFFFF;
+    border: 1px solid #F0D2B0;
+    margin: 16px;
+padding: 14px;
+margin-bottom: 14px;
+padding: 6px 10px; 
+}
+
+    table {
+      width: 100%; 
+    }
+
+    th, td {
+      border: 1px solid rgb(0, 0, 0);
+    }
+
+img {
+border: 1px solid #F0D2B0;
+}
